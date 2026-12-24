@@ -8,8 +8,8 @@
 
 body {
     background: #fff8fa;
-    padding: 5px 10px;
     color: #57333e;
+    padding: 5px 10px;
 }
 
 .container {
@@ -18,13 +18,13 @@ body {
     min-height: 425px;
 }
 
-/* ส่วนหัวเว็บไซต์ */
+/* ส่วนหัว */
 header {
     background: linear-gradient(120deg, #d94f83, #f39ab8, #f7b8ce);
     color: white;
     text-align: center;
     padding: 15px 10px;
-    height: 105px;
+    min-height: 105px;
 }
 
 .logo {
@@ -60,11 +60,11 @@ header a {
     font-size: 10px;
 }
 
-/* เกี่ยวกับแผนกวิชา */
+/* เกี่ยวกับแผนก */
 .about {
     text-align: center;
     padding: 25px 15px;
-    height: 98px;
+    min-height: 98px;
 }
 
 h2 {
@@ -79,7 +79,7 @@ h2 {
     color: #86616e;
 }
 
-/* หลักสูตรที่เปิดสอน */
+/* หลักสูตร */
 .courses {
     background: #fff0f5;
     text-align: center;
@@ -119,7 +119,7 @@ h2 {
     line-height: 1.5;
 }
 
-/* ส่วนท้ายเว็บไซต์ */
+/* ส่วนท้าย */
 footer {
     background: #593044;
     color: white;
@@ -136,4 +136,19 @@ footer h3 {
 footer p {
     font-size: 9px;
     line-height: 1.8;
+}
+
+/* รองรับโทรศัพท์ */
+@media (max-width: 500px) {
+    .course-box {
+        flex-wrap: wrap;
+    }
+
+    .course {
+        width: 90%;
+    }
+
+    header h1 {
+        font-size: 16px;
+    }
 }
