@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Tahoma, sans-serif;
+}
+
+body {
+    background: #fff8fa;
+    padding: 5px 10px;
+    color: #57333e;
+}
+
+.container {
+    border: 2px solid #e8a1b5;
+    width: 100%;
+    min-height: 425px;
+}
+
+/* ส่วนหัวเว็บไซต์ */
+header {
+    background: linear-gradient(120deg, #d94f83, #f39ab8, #f7b8ce);
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    height: 105px;
+}
+
+.logo {
+    background: white;
+    color: #d94f83;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    margin: 0 auto 8px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+
+header a {
+    display: inline-block;
+    background: white;
+    color: #d94f83;
+    text-decoration: none;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 10px;
+}
+
+/* เกี่ยวกับแผนกวิชา */
+.about {
+    text-align: center;
+    padding: 25px 15px;
+    height: 98px;
+}
+
+h2 {
+    color: #c34d78;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.about p {
+    font-size: 10px;
+    line-height: 1.8;
+    color: #86616e;
+}
+
+/* หลักสูตรที่เปิดสอน */
+.courses {
+    background: #fff0f5;
+    text-align: center;
+    padding: 25px 15px;
+    min-height: 165px;
+}
+
+.course-box {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.course {
+    background: white;
+    width: 150px;
+    padding: 15px 10px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(204, 100, 139, 0.2);
+}
+
+.course .icon {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.course h3 {
+    font-size: 11px;
+    color: #c34d78;
+    margin-bottom: 8px;
+}
+
+.course p {
+    font-size: 9px;
+    color: #86616e;
+    line-height: 1.5;
+}
+
+/* ส่วนท้ายเว็บไซต์ */
+footer {
+    background: #593044;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    min-height: 55px;
+}
+
+footer h3 {
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+footer p {
+    font-size: 9px;
+    line-height: 1.8;
+}
